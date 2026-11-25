@@ -10,6 +10,7 @@ The selected midpoint is $27.90 per share, representing 28.5% upside to the valu
 
 - `Diageo_Trading_Comps_Application_Ready.xlsx` - complete Excel model, source register, audit trail, model guide and application materials.
 - `Diageo_Trading_Comps_Case_Study.pdf` - one-page summary of methodology, results and limitations.
+- `Diageo_Model_Interview_Prep.pdf` - technical and judgment-based questions for explaining and defending the model.
 
 ## Suggested review order
 
